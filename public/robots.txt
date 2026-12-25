@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://rajin-mansuri.vercel.app/sitemap.xml
